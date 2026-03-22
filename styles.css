@@ -1,0 +1,43 @@
+.ghostype-tutorial {
+	border: 1px solid var(--background-modifier-border);
+	background: var(--background-secondary);
+	border-radius: 10px;
+	padding: 12px;
+	margin-bottom: 16px;
+}
+
+.ghostype-tutorial h3 {
+	margin-top: 0;
+	margin-bottom: 8px;
+}
+
+.ghostype-tutorial ol {
+	margin-top: 6px;
+	margin-bottom: 8px;
+	padding-left: 20px;
+}
+
+.ghostype-tutorial p {
+	margin: 0;
+	color: var(--text-muted);
+}
+
+.ghostype-faq {
+	border-top: 1px dashed var(--background-modifier-border);
+	padding-top: 8px;
+}
+
+.ghostype-faq p {
+	margin: 6px 0;
+	color: var(--text-muted);
+}
+
+.ghostype-inline-suggestion {
+	color: var(--text-faint);
+	opacity: 0.85;
+	pointer-events: none;
+	font-style: italic;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+	word-break: break-word;
+}

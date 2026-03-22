@@ -1,0 +1,9 @@
+{
+	"id": "ghostype",
+	"name": "Ghostype",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "AI-powered inline text completion plugin with custom API, model profiles, and guided settings UX.",
+	"author": "shiokou",
+	"isDesktopOnly": false
+}
